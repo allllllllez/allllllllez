@@ -91,7 +91,7 @@ Summary:
 
 - 🎤 登壇 9 回 （Snowflake World Tour Tokyo 2026 / Snowflake Tech Fast Track / 試されDATA SAPPORO #3 / Snowflake女子会 #8 / ...）
 - 🔁 SnowVillage Mayors / Snowflake女子会 / Frosty Friday / SnowVillage コンテナグループ / pUG 運営
-- 📍 3社合同 失敗談の供養祭 / Code-Driven データ分析ナイト #3
+- 📍 3社合同 失敗談の供養祭 / Code-Driven データ分析ナイト #3 / Snowflake OKINAWA User Group
 
 <details>
 <summary> 一覧 </summary>
@@ -110,7 +110,7 @@ Summary:
 | 8/25 | #p_UG pUG FES 2026 ~最新のデータ/AI活用事例を学んでつながれる1日~ | 🔁 | [connpass](https://pug.connpass.com/event/399492/)<br>[まとめ](https://posfie.com/@__allllllllez__/p/F267bB2) |
 | 8/27 | Snowflake女子会 #8 〜語って、広げる。女性エンジニアのキャリア〜 | 🎤 | [TECHPLAY](https://techplay.jp/event/998439) |
 | 9/10 | Snowflake World Tour Tokyo 2026 | 🎤 | [イベントページ](https://www.snowflake.com/ja/world-tour/tokyo/)<br>[資料](https://speakerdeck.com/__allllllllez__/adaptive-warehouse-o-ima-sugu-dounyuu-subeki-riyuu-to-mayota-toki-no-handan-kijun)<br>[まとめ](https://posfie.com/@__allllllllez__/p/QWpkS2Q) |
-| 10/24 | 沖縄の企業に聞いてみた。Snowflake、実際使ってどうですか！？<br>〜第2回 Snowflake OKINAWA User Group | 🔁🎤 | [TECHPLAY](https://techplay.jp/event/1000826)<br>[まとめ](https://posfie.com/@__allllllllez__/p/jSYeJQ1) |
+| 10/24 | 沖縄の企業に聞いてみた。Snowflake、実際使ってどうですか！？<br>〜第2回 Snowflake OKINAWA User Group | 📍🎤 | [TECHPLAY](https://techplay.jp/event/1000826)<br>[まとめ](https://posfie.com/@__allllllllez__/p/jSYeJQ1) |
 | 11/28 | 熊本で会おう！チャリティLT大会 | 🎤 | [connpass](https://fukuoka-tech-output.connpass.com/event/408309/)<br>[資料](https://speakerdeck.com/__allllllllez__/20261128-kumamoto-lt-koukaiyou) |
 | 12/14 | Polar Bar Osaka #2（SnowVillage WEST×Snowflake女子会コラボ） | 🔁🎤 | [TECHPLAY](https://techplay.jp/event/1002060)<br>[資料](https://speakerdeck.com/__allllllllez__/20261214-snowflake-ai-security-handson)<br>[ハンズオン資料](https://github.com/allllllllez/20261214_snowflake_wmn_AI_security) |
 
@@ -182,7 +182,7 @@ Summary:
 | 9/27 | 第23回同窓会総会ならびに公開講演会・情報科学研究科DEIに関する教育FD（東北大学大学院情報科学研究科） | 🎤 | [開催案内](https://www.is.tohoku.ac.jp/~alumni/alumniGSIS/23st_alumni.html) |
 | 11/15 | #TROCCOUG 東京：TROCCOで取り組むデータ活用とリバースETL | 🔁 | [connpass](https://pug.connpass.com/event/336595/) |
 | 11/22 | Snowflake女子会 -#2- ～広がるつながり、加速する未来 ‐キャリアと技術で進む私たちの一歩‐～ | 🔁 | [TECHPLAY](https://techplay.jp/event/960109) |
-| 11/22 | Snowflake最新情報キャッチアップ＆LT大会！～第1回Snowflake OKINAWA User Group | 🔁🎤 | [TECHPLAY](https://techplay.jp/event/960110) |
+| 11/22 | Snowflake最新情報キャッチアップ＆LT大会！～第1回Snowflake OKINAWA User Group | 📍🎤 | [TECHPLAY](https://techplay.jp/event/960110) |
 | 12/10 | 01（zeroONE）2024 | 🎤 | [イベントページ](https://primenumber.com/01/2024)<br>[タイムテーブル(T-2)](https://primenumber.com/01/2024/timetable/T-2)<br>[まとめ](https://togetter.com/li/2479161) |
 | 12/13 | Snowflake女子会 #3 ～新しい出会いとアイディア満載！ 男女問わずの懇親会!!～ | 🔁🎤 | [TECHPLAY](https://techplay.jp/event/963829)<br>[まとめ](https://togetter.com/li/2484163)<br>[登壇資料](https://speakerdeck.com/__allllllllez__/5fen-dewakaru-snowpark-container-service) |
 
