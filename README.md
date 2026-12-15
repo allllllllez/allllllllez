@@ -87,6 +87,12 @@ Snowflake Data Superheroes <a href="https://medium.com/snowflake/introducing-the
 
 ### 2026年
 
+Summary:
+
+- 🎤 登壇 9 回 （Snowflake World Tour Tokyo 2026 / Snowflake Tech Fast Track / 試されDATA SAPPORO #3 / Snowflake女子会 #8 / ...）
+- 🔁 SnowVillage Mayors / Snowflake女子会 / Frosty Friday / SnowVillage コンテナグループ / pUG 運営
+- 📍 3社合同 失敗談の供養祭 / Code-Driven データ分析ナイト #3
+
 <details>
 <summary> 一覧 </summary>
 
@@ -105,7 +111,8 @@ Snowflake Data Superheroes <a href="https://medium.com/snowflake/introducing-the
 | 8/27 | Snowflake女子会 #8 〜語って、広げる。女性エンジニアのキャリア〜 | 🎤 | [TECHPLAY](https://techplay.jp/event/998439) |
 | 9/10 | Snowflake World Tour Tokyo 2026 | 🎤 | [イベントページ](https://www.snowflake.com/ja/world-tour/tokyo/)<br>[資料](https://speakerdeck.com/__allllllllez__/adaptive-warehouse-o-ima-sugu-dounyuu-subeki-riyuu-to-mayota-toki-no-handan-kijun)<br>[まとめ](https://posfie.com/@__allllllllez__/p/QWpkS2Q) |
 | 10/24 | 沖縄の企業に聞いてみた。Snowflake、実際使ってどうですか！？<br>〜第2回 Snowflake OKINAWA User Group | 🔁🎤 | [TECHPLAY](https://techplay.jp/event/1000826)<br>[まとめ](https://posfie.com/@__allllllllez__/p/jSYeJQ1) |
-| 12/14 | Polar Bar Osaka #2（SnowVillage WEST×Snowflake女子会コラボ） | 🔁🎤 | [TECHPLAY](https://techplay.jp/event/1002060) |
+| 11/28 | 熊本で会おう！チャリティLT大会 | 🎤 | [connpass](https://fukuoka-tech-output.connpass.com/event/408309/)<br>[資料](https://speakerdeck.com/__allllllllez__/20261128-kumamoto-lt-koukaiyou) |
+| 12/14 | Polar Bar Osaka #2（SnowVillage WEST×Snowflake女子会コラボ） | 🔁🎤 | [TECHPLAY](https://techplay.jp/event/1002060)<br>[資料](https://speakerdeck.com/__allllllllez__/20261214-snowflake-ai-security-handson)<br>[ハンズオン資料](https://github.com/allllllllez/20261214_snowflake_wmn_AI_security) |
 
 
 </details>
