@@ -12,17 +12,17 @@ jobs:
       contents: write
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Pull in Zenn posts
-        uses: gautamkrishnar/blog-post-workflow@master
+        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # 1.9.8
         with:
           comment_tag_name: "Zenn"
           feed_list: "https://zenn.dev/allllllllez/feed"
           max_post_count: 2
 
       - name: Pull in SpeakerDeck posts
-        uses: gautamkrishnar/blog-post-workflow@master
+        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # 1.9.8
         with:
           comment_tag_name: "SpeakerDeck"
           feed_list: "https://speakerdeck.com/__allllllllez__.rss"
