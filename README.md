@@ -91,7 +91,7 @@ Summary:
 
 - 🎤 登壇 10 回 （Snowflake World Tour Tokyo 2026 / Snowflake Tech Fast Track / 試されDATA SAPPORO #3 / Snowflake女子会 #8 / ...）
 - 🔁 SnowVillage Mayors / Snowflake女子会 / Frosty Friday / SnowVillage コンテナグループ / pUG 運営
-- 📍 3社合同 失敗談の供養祭 / Code-Driven データ分析ナイト #3 / Snowflake OKINAWA User Group / Expedition Meetup
+- 📍 3社合同 失敗談の供養祭 / Code-Driven データ分析ナイト #3 / Snowflake OKINAWA User Group
 
 <details>
 <summary> 一覧 </summary>
